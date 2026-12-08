@@ -1,6 +1,6 @@
 {
   "version": 11,
-  "updated": "2026-11-10",
+  "updated": "2026-12-08",
   "source": "https://go.dev/wiki/Conferences",
   "license": "CC0-1.0",
   "schema": {
@@ -75,11 +75,6 @@
       "website": "https://gopherconindia.org/",
       "links": [
         {
-          "label": "CFP",
-          "url": "https://cfp.gopherconindia.org/",
-          "endsAt": "2026-08-23"
-        },
-        {
           "label": "Tickets",
           "url": "https://tickets.tixly.in/e/gophercon-india-2026"
         },
@@ -128,7 +123,7 @@
     {
       "id": "gophercon-europe-2027",
       "title": "GopherCon Europe 2027",
-      "description": "Europe's biggest Go gathering celebrates its 10th year in Berlin, running together with HeyAI: backends, cloud and platforms that stay fast and reliable at scale. Early-bird tickets until 1 December 2026.",
+      "description": "Europe's biggest Go gathering celebrates its 10th year in Berlin, running together with HeyAI: backends, cloud and platforms that stay fast and reliable at scale. Three tracks: Go, AI engineering (HeyAI) and sponsors.",
       "startDate": "2027-06-14",
       "endDate": "2027-06-17",
       "type": "conference",
@@ -139,9 +134,9 @@
           "url": "https://besondere-orte.com/de/locations/umweltforum"
         },
         {
-          "label": "Early-bird tickets",
-          "url": "https://buy.stripe.com/00waEYaeVeXp7lRdAb7IY0U",
-          "endsAt": "2026-12-01"
+          "label": "Early-rate tickets",
+          "url": "https://www.gophercon.eu/#tickets",
+          "endsAt": "2027-01-31"
         }
       ],
       "locations": [
@@ -172,7 +167,6 @@
     },
     {
       "id": "gophercon-china-2026",
-      "unverified": true,
       "title": "GopherCon China 2026",
       "description": "Announced for 15–16 October 2026 in Shanghai — the official site has since reverted to a date-TBD placeholder with no venue published; check there before planning around it.",
       "startDate": "2026-10-15",
@@ -630,6 +624,33 @@
         {
           "label": "Venue",
           "url": "https://lanavemadrid.com/en/"
+        }
+      ]
+    },
+    {
+      "id": "gophercon-south-africa-2027",
+      "unverified": true,
+      "title": "GopherCon South Africa 2027",
+      "description": "The second GopherCon South Africa: two days of talks, networking and socials at Momentum’s head office in Centurion, between Johannesburg and Pretoria, under the theme “Go Beyond – Building the Future with Go”. Separate from GopherCon Africa (Nairobi).",
+      "startDate": "2027-02-17",
+      "endDate": "2027-02-18",
+      "type": "conference",
+      "website": "https://gopherconf.co.za/",
+      "locations": [
+        {
+          "city": "Centurion",
+          "country": "South Africa",
+          "region": "Africa"
+        }
+      ],
+      "links": [
+        {
+          "label": "CFP",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLScgb75cWKXeu4PuAPw_uDVcsn_ZoHr_yUMF26pneYfYzhHWqQ/viewform"
+        },
+        {
+          "label": "Venue map",
+          "url": "https://maps.app.goo.gl/Yjrr1j2DjKs7UUaa7"
         }
       ]
     },
